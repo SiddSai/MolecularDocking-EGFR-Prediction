@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+# rdkit-pypi - use terminal command explained in readme
+matplotlib
+seaborn
+xgboost
+joblib
+jupyter
+# PyTorch (install based on your system):
+# https://pytorch.org/get-started/locally/
