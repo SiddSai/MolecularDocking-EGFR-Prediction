@@ -1,5 +1,6 @@
 from pathlib import Path
 import pandas as pd
+import numpy as np
 
 def load_clean_data(file_path: str | Path) -> pd.DataFrame:
 
